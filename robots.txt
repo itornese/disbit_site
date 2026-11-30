@@ -2,6 +2,7 @@
 
 User-agent: *
 Allow: /
+Disallow: /cdn-cgi/
 
 # Assistenti AI che citano il sito nelle risposte (ricerca in tempo reale)
 User-agent: OAI-SearchBot
@@ -11,6 +12,7 @@ User-agent: Claude-User
 User-agent: PerplexityBot
 User-agent: Perplexity-User
 Allow: /
+Disallow: /cdn-cgi/
 
 # Raccolta di contenuti per l'addestramento dei modelli
 User-agent: GPTBot
@@ -19,5 +21,6 @@ User-agent: Google-Extended
 User-agent: Applebot-Extended
 User-agent: CCBot
 Allow: /
+Disallow: /cdn-cgi/
 
 Sitemap: https://disbit.it/sitemap.xml
