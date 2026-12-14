@@ -4,6 +4,11 @@
 
 DISBIT è anche il nome del metodo di lavoro: Discover, Invent, Simplify, Build IT. Prima si capisce il processo, poi lo si progetta e lo si semplifica; la tecnologia (IT) arriva per ultima. DISBIT è una ditta individuale (P.IVA IT17464071004), non una società. I clienti non vengono nominati per riservatezza e i risultati dei casi sono stime dichiarate come tali.
 
+## Approccio
+- Il valore è nell'analisi: individuare con precisione il percorso per migliorare un processo specifico, senza modelli preconfezionati.
+- Non sempre la risposta è tecnologica: spesso sta nel modo di organizzare il lavoro, coordinare le attività e guidare le persone (management, coordinamento, coaching delle risorse), fino alla piena adozione del cambiamento.
+- Quando la risposta è uno strumento, l'analisi si traduce in pochi giorni in un prototipo operativo (Proof of Concept) calato sull'esigenza emersa e provato su dati reali; lo strumento definitivo si sceglie dopo, sui fatti: estendere quelli in uso, adottarne uno di mercato o svilupparne uno su misura. DISBIT non è una software house.
+
 ## Pagine principali
 - [Home (italiano)](https://disbit.it/): proposta di valore, metodo DISBIT, aree di intervento, casi, profilo, contatti
 - [Home (English)](https://disbit.it/en/): versione inglese completa
