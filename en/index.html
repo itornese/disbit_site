@@ -82,7 +82,6 @@ nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--hero-bg)
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .brand{display:flex;align-items:center;gap:14px;text-decoration:none}
 .brand img{height:19px;width:auto}
-.brand span{font-size:13px;font-weight:500;letter-spacing:.04em;color:var(--hero-muted);padding-left:14px;border-left:1px solid #ffffff2e}
 nav ul{display:flex;gap:26px;list-style:none;align-items:center}
 nav ul a{text-decoration:none;font-size:14px;color:var(--hero-muted)}
 nav ul a:hover{color:var(--hero-ink)}
@@ -92,7 +91,7 @@ nav.open ul a.lang{border:0;border-bottom:1px solid #ffffff10;border-radius:0;pa
 @media (max-width:860px){nav ul li.lang-li{display:list-item!important}nav:not(.open) ul{gap:12px}}
 .nav-cta{background:var(--btn);color:var(--btn-ink)!important;padding:8px 16px;border-radius:99px}
 @media (max-width:860px){nav ul li:not(:last-child){display:none}}
-@media (max-width:420px){.brand span{display:none}.nav-cta{padding:7px 12px;font-size:13px!important}}
+@media (max-width:420px){.nav-cta{padding:7px 12px;font-size:13px!important}}
 footer .foot-brand img{height:14px;width:auto;opacity:.85}
 footer .wrap{align-items:center}
 
@@ -338,6 +337,20 @@ main p b{font-weight:700;color:var(--ink)}
 .gov-grid p{font-size:15px;color:var(--ink-2);margin-top:6px;line-height:1.55}
 @media (max-width:900px){.gov-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:520px){.gov-grid{grid-template-columns:1fr;gap:20px}}
+.sim{margin-top:56px;padding-top:36px;border-top:1px solid var(--line)}
+.sim-flow{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:28px}
+.sim-flow li{position:relative;padding-top:14px;border-top:2px solid var(--teal)}
+.sim-flow li.sim-key{border-top-color:var(--orange)}
+.sim-flow li:not(:last-child)::after{content:"→";position:absolute;top:-13px;right:-29px;width:22px;text-align:center;font-size:17px;line-height:22px;color:var(--muted)}
+.sim-n{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--muted)}
+.sim-key .sim-n{color:var(--orange-ink)}
+.sim .gov-title em{display:block}
+.sim .gov-lead,.gov .gov-lead{max-width:none}
+.gov-short{display:none}
+.sim .gov-lead b,.gov .gov-lead b{color:var(--ink);font-weight:650}
+.sim-flow h4{font-size:16.5px;letter-spacing:-.01em;margin-top:2px}
+.sim-flow p{font-size:15px;color:var(--ink-2);margin-top:6px;line-height:1.55}
+@media (max-width:760px){.sim-flow{grid-template-columns:1fr;gap:20px}.sim-flow li::after{display:none}}
 .area .num span{color:var(--ink);letter-spacing:.14em;margin-left:6px}
 .crow .cbody .ctx{display:block;color:var(--muted);font-size:14.5px;margin-bottom:2px}
 .about .role-p{margin-top:16px}
@@ -362,6 +375,13 @@ main p b{font-weight:700;color:var(--ink)}
 .principle{overflow:hidden}
 .principle .pthumb{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 14px;aspect-ratio:640/278;height:auto;object-fit:cover;border-bottom:1px solid var(--line);transition:transform .3s}
 .principle:hover .pthumb,.principle:focus-visible .pthumb{transform:scale(1.03)}
+/* marchio con descrittore su due righe */
+.brand-tagline{display:flex;flex-direction:column;gap:1px;font-size:11px;font-weight:500;font-style:italic;letter-spacing:.015em;line-height:1.2;color:var(--hero-ink);white-space:nowrap}
+.brand-lockup{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.foot-tagline{font-size:13px;font-style:italic;color:var(--muted)}
+@media (max-width:767px){.brand-lockup{display:block;position:relative}.brand-lockup img{width:140px;height:auto;display:block}.brand-tagline{display:block;position:relative;width:140px;margin-top:5px;padding-top:8px;font-style:normal;text-transform:uppercase;font-size:7.7px;font-weight:400;letter-spacing:1.86px;line-height:1;white-space:nowrap}.brand-tagline::before{content:"";position:absolute;left:0;top:0;width:140px;height:3px;background:linear-gradient(90deg,#f0913f 0,#f0913f 35%,rgba(240,145,63,0) 100%);clip-path:polygon(0 0,100% 42%,100% 58%,0 100%);border-radius:2px 0 0 2px}}
+@media (max-width:380px){.brand-lockup img,.brand-tagline,.brand-tagline::before{width:128px}.brand-tagline{font-size:7.06px;letter-spacing:1.71px}}
+@media (min-width:768px){nav .wrap{height:76px}section{scroll-margin-top:76px}.brand-lockup img{width:156px;height:auto;display:block}.brand-lockup{position:relative;display:block}.brand-tagline{position:absolute;top:100%;left:0;width:156px;margin-top:6px;padding-top:9px;font-style:normal;font-variant:normal;text-transform:uppercase;font-size:8.6px;font-weight:400;letter-spacing:2.08px;line-height:1;white-space:nowrap}.brand-tagline::before{content:"";position:absolute;left:0;top:0;width:156px;height:3px;background:linear-gradient(90deg,#f0913f 0,#f0913f 35%,rgba(240,145,63,0) 100%);clip-path:polygon(0 0,100% 42%,100% 58%,0 100%);border-radius:2px 0 0 2px}nav .wrap{height:86px}section{scroll-margin-top:86px}}
 /* CONTATTI */
 .contact{background:var(--hero-bg);color:var(--hero-ink)}
 .contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
@@ -436,7 +456,20 @@ footer a{color:var(--hero-muted)}
   .signals-foot{font-size:16px;margin-top:16px}
 
   /* 3 · percorso: cinque righe */
-  #come .lead,.gov{display:none}
+  #come .lead{display:none}
+  .gov{margin-top:22px;padding-top:20px}
+  .gov .gov-title{font-size:19px;line-height:1.3}
+  .gov .gov-lead{display:none}
+  .gov-short{display:block;color:var(--ink-2);font-size:15.5px;margin-top:8px}
+  .gov-grid{margin-top:16px;gap:12px}
+  .gov-grid h4{padding-top:10px}
+  .gov-grid p{font-size:14.5px;margin-top:4px}
+  .sim{margin-top:22px;padding-top:20px}
+  .sim .gov-title{font-size:19px;line-height:1.3}
+  .sim .gov-lead{display:none}
+  .sim-flow{margin-top:16px;gap:12px}
+  .sim-flow li{padding-top:10px}
+  .sim-flow p{font-size:14.5px;margin-top:4px}
   .path{display:block;margin-top:16px}
   .phase{display:grid;grid-template-columns:auto 1fr auto;column-gap:12px;align-items:center;padding:10px 14px;margin-bottom:6px;cursor:pointer}
   .m-tap{cursor:pointer;-webkit-tap-highlight-color:transparent}
@@ -534,7 +567,7 @@ label .req{font-weight:400;opacity:.85}
 
 <nav>
   <div class="wrap">
-    <a href="#top" class="brand"><img src="/assets/disbit-logo-light.svg?v=2" alt="DISBIT" width="124" height="19"><span>Ilario Tornese</span></a>
+    <a href="#top" class="brand" aria-label="DISBIT · Innovation Governance"><span class="brand-lockup"><img src="/assets/disbit-logo-light.svg?v=2" alt="DISBIT" width="124" height="19"><span class="brand-tagline" aria-hidden="true"><span>Innovation Governance</span></span></span></a>
     <div class="nav-right">
     <ul id="menu">
       <li><a href="#come">How I work</a></li>
@@ -633,14 +666,24 @@ label .req{font-weight:400;opacity:.85}
         <div class="out"><b>You get</b>Technology chosen to fit the process, integrated and ready to evolve.</div>
       </div>
     </div>
+    <div class="sim">
+      <h3 class="gov-title">The value is in the analysis: pinpointing the exact path to improvement. <em>When the answer is a tool, a working prototype within days.</em></h3>
+      <p class="gov-lead">The answer is not always technological: often it lies in how <b>work is organised</b>, <b>activities are coordinated</b> and <b>people are led</b>. When a tool is needed, artificial intelligence has made building it <b>fast and accessible</b>. What makes the difference is knowing <b>precisely what to build</b>: which steps to remove, what to automate, which data really matter. That is <b>the core of the analysis</b>. From there, <b>in a very short time</b>, comes a <b>working prototype</b> (Proof of Concept) <b>shaped exactly around the need that emerged</b>: it is tested with <b>real data</b>, the <b>room for optimisation</b> is measured and decisions are made <b>on facts</b>. The final tool is chosen afterwards: extending the ones already in use, adopting one from the market, or developing a custom one.</p>
+      <ol class="sim-flow">
+        <li><span class="sim-n">01</span><h4>Analysis</h4><p>The path to improvement, pinpointed precisely on the specific process.</p></li>
+        <li class="sim-key"><span class="sim-n">02</span><h4>Working prototype</h4><p>Within days, shaped exactly around the need that emerged and tested on real data.</p></li>
+        <li><span class="sim-n">03</span><h4>Tool</h4><p>A technical choice, made on facts: already in use, from the market or custom-built.</p></li>
+      </ol>
+    </div>
     <div class="gov">
-      <h3 class="gov-title">One point of contact <em>throughout the entire process.</em></h3>
-      <p class="gov-lead">In complex initiatives, value gets lost between one step and the next: between those who decide, those who deliver and those who use the result. My role is to keep the whole path aligned, from analysis to delivery.</p>
+      <h3 class="gov-title">What no AI can do: <em>lead people through change.</em></h3>
+      <p class="gov-short">A process only truly improves when people adopt it.</p>
+      <p class="gov-lead">A process only truly improves when people adopt it. That is why my contribution does not stop at the analysis: <b>management</b>, <b>coordination</b> and <b>coaching</b> keep objectives, people and results together, from kick-off to full adoption.</p>
       <div class="gov-grid">
-        <div><h4>End-to-end view</h4><p>Processes, systems and dependencies read as a single flow, not in silos.</p></div>
-        <div><h4>Alignment</h4><p>Management objectives drive design and delivery choices.</p></div>
-        <div><h4>Governance</h4><p>Clear visibility of responsibilities, priorities, progress and risks for everyone involved.</p></div>
-        <div><h4>Value check</h4><p>Results are measured against the agreed indicators, phase after phase.</p></div>
+        <div><h4>End-to-end direction</h4><p>Processes, systems and dependencies read as a single flow, with priorities and risks under control.</p></div>
+        <div><h4>Coordination</h4><p>Those who decide, those who deliver and those who use the result aligned on the same goals.</p></div>
+        <div><h4>People coaching</h4><p>Skills and autonomy that stay in the company, even after the project.</p></div>
+        <div><h4>Value check</h4><p>Results measured against the agreed indicators, phase after phase.</p></div>
       </div>
     </div>
   </div>
@@ -833,7 +876,7 @@ label .req{font-weight:400;opacity:.85}
 <div class="m-bar" aria-hidden="true"><a href="#contatti" tabindex="-1">Let’s talk →</a></div>
 
 <footer>
-  <div class="wrap"><span class="foot-brand"><img src="/assets/disbit-logo-light.svg?v=2" alt="DISBIT" width="92" height="14"></span><span>DISBIT by Ilario Tornese · VAT IT17464071004</span><span><a href="/en/privacy">Privacy</a> · © 2026</span></div>
+  <div class="wrap"><span class="foot-brand"><img src="/assets/disbit-logo-light.svg?v=2" alt="DISBIT" width="92" height="14"></span><span class="foot-tagline">Innovation Governance</span><span>DISBIT by Ilario Tornese · VAT IT17464071004</span><span><a href="/en/privacy">Privacy</a> · © 2026</span></div>
 </footer>
 
 <script>
