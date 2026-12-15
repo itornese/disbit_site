@@ -1,8 +1,8 @@
 # DISBIT
 
-> DISBIT è lo studio di consulenza indipendente di Ilario Tornese, ingegnere gestionale e Innovation Manager certificato UNI 11814 (iscritto all'elenco MIMIT), con sede a Roma. Affianca aziende e fornitori di servizi nella governance di servizi, commesse e programmi complessi e nell'analisi, reingegnerizzazione e digitalizzazione dei processi operativi e logistici. Lavora in italiano e in inglese.
+> DISBIT è il metodo ideato da Ilario Tornese, ingegnere gestionale e Innovation Manager certificato UNI 11814 (iscritto all'elenco MIMIT), consulente indipendente con sede a Roma. Con questo metodo affianca aziende e fornitori di servizi nella governance di servizi, commesse e programmi complessi e nell'analisi, reingegnerizzazione e digitalizzazione dei processi operativi e logistici. Lavora in italiano e in inglese.
 
-DISBIT è anche il nome del metodo di lavoro: Discover, Invent, Simplify, Build IT. Prima si capisce il processo, poi lo si progetta e lo si semplifica; la tecnologia (IT) arriva per ultima. DISBIT è una ditta individuale (P.IVA IT17464071004), non una società. I clienti non vengono nominati per riservatezza e i risultati dei casi sono stime dichiarate come tali.
+Il nome è l'acronimo delle fasi del metodo: Discover, Invent, Simplify, Build IT. Prima si capisce il processo, poi lo si progetta e lo si semplifica; la tecnologia (IT) arriva per ultima. DISBIT è anche il nome con cui Ilario Tornese opera come ditta individuale (P.IVA IT17464071004), non una società. I clienti non vengono nominati per riservatezza e i risultati dei casi sono stime dichiarate come tali.
 
 ## Approccio
 - Il valore è nell'analisi: individuare con precisione il percorso per migliorare un processo specifico, senza modelli preconfezionati.
